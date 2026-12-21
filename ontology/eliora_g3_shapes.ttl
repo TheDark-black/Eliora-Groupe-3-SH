@@ -1,0 +1,100 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix progres: <http://example.org/eliora/g3/ontology#> .
+@prefix shapes: <http://example.org/eliora/g3/shapes#> .
+
+# Formes SHACL du graphe ÉLIORA G3 (étape 7).
+# Chaque forme correspond à une classe du modèle (ontology/schema_modele.png).
+
+shapes:PublicationShape a sh:NodeShape ;
+    sh:targetClass fabio:JournalArticle, fabio:ConferencePaper, fabio:Expression ;
+    sh:property [
+        sh:path dcterms:identifier ;
+        sh:minCount 1 ;
+        sh:message "Une publication doit avoir au moins un identifiant (dcterms:identifier)." ;
+    ] ;
+    sh:property [
+        sh:path dcterms:title ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:message "Une publication doit avoir exactement un titre (dcterms:title), de type littéral." ;
+    ] ;
+    sh:property [
+        sh:path dcterms:issued ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:gYear ;
+        sh:message "L'année (dcterms:issued) doit être unique et de type xsd:gYear." ;
+    ] ;
+    sh:property [
+        sh:path dcterms:subject ;
+        sh:nodeKind sh:IRI ;
+        sh:class skos:Concept ;
+        sh:message "Un sujet (dcterms:subject) doit être un concept SKOS identifié par une IRI." ;
+    ] ;
+    sh:property [
+        sh:path progres:discipline ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class skos:Concept ;
+        sh:message "Une publication doit avoir une seule discipline (progres:discipline), de type skos:Concept." ;
+    ] ;
+    sh:property [
+        sh:path dcterms:creator ;
+        sh:class progres:AuthorBlock ;
+        sh:message "Le créateur (dcterms:creator) doit être un progres:AuthorBlock (bloc d'auteurs anonymisé)." ;
+    ] ;
+    sh:property [
+        sh:path dcterms:isPartOf ;
+        sh:class fabio:Journal ;
+        sh:message "dcterms:isPartOf doit pointer vers une revue (fabio:Journal)." ;
+    ] ;
+    sh:property [
+        sh:path dcterms:language ;
+        sh:nodeKind sh:IRI ;
+        sh:pattern "^http://lexvo\\.org/id/iso639-3/[a-z]{3}$" ;
+        sh:message "La langue (dcterms:language) doit être une IRI Lexvo ISO 639-3." ;
+    ] .
+
+shapes:ConceptShape a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ;
+        sh:uniqueLang true ;
+        sh:message "Un concept doit avoir au moins un libellé préféré, et un seul par langue." ;
+    ] ;
+    sh:property [
+        sh:path skos:inScheme ;
+        sh:minCount 1 ;
+        sh:class skos:ConceptScheme ;
+        sh:message "Un concept doit appartenir à un schéma (skos:inScheme)." ;
+    ] ;
+    sh:property [
+        sh:path skos:exactMatch ;
+        sh:nodeKind sh:IRI ;
+        sh:message "skos:exactMatch doit pointer vers une IRI." ;
+    ] ;
+    sh:property [
+        sh:path skos:closeMatch ;
+        sh:nodeKind sh:IRI ;
+        sh:message "skos:closeMatch doit pointer vers une IRI." ;
+    ] .
+
+shapes:AuthorBlockShape a sh:NodeShape ;
+    sh:targetClass progres:AuthorBlock ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "/auteur_bloc_" ;
+    sh:message "Un bloc d'auteurs doit avoir une IRI contenant auteur_bloc_ (identifiant anonymisé du corpus)." .
+
+shapes:JournalShape a sh:NodeShape ;
+    sh:targetClass fabio:Journal ;
+    sh:property [
+        sh:path dcterms:title ;
+        sh:minCount 1 ;
+        sh:message "Une revue doit avoir un titre." ;
+    ] .

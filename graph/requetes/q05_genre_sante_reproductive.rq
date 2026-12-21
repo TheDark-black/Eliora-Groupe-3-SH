@@ -1,0 +1,17 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?id ?titre ?mot_cle
+WHERE {
+  ?p dcterms:subject ?c ;
+     dcterms:identifier ?id ;
+     dcterms:title ?titre .
+  FILTER(!STRSTARTS(STR(?id), "http"))
+  ?c skos:prefLabel|skos:altLabel ?mot_cle .
+  FILTER(REGEX(STR(?mot_cle), "contracepti|planification familiale|family planning|genre|gender|femme|women|veuvage|mariage|fécondité|fertility|avortement|abortion|santé maternelle|mortalité maternelle", "i"))
+  FILTER(!REGEX(STR(?mot_cle), "royaume|langue", "i"))  # exclut les faux positifs repérés
+}
+ORDER BY ?id

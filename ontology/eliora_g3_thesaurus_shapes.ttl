@@ -1,0 +1,68 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix shapes: <http://example.org/eliora/g3/shapes#> .
+
+# Formes SHACL du thésaurus SHS ÉLIORA G3 (étapes 4 et 7).
+
+shapes:ConceptThesaurusShape a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 2 ;
+        sh:uniqueLang true ;
+        sh:languageIn ( "fr" "en" ) ;
+        sh:message "Un concept doit avoir au plus un libellé préféré par langue (fr, en)." ;
+    ] ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:qualifiedValueShape [ sh:languageIn ( "fr" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "Un concept doit avoir un libellé préféré en français." ;
+    ] ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:qualifiedValueShape [ sh:languageIn ( "en" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "Un concept doit avoir un libellé préféré en anglais." ;
+    ] ;
+    sh:property [
+        sh:path skos:inScheme ;
+        sh:minCount 1 ;
+        sh:class skos:ConceptScheme ;
+        sh:message "Un concept doit appartenir à un schéma (skos:inScheme)." ;
+    ] ;
+    sh:or (
+        [ sh:property [ sh:path skos:broader ; sh:minCount 1 ] ]
+        [ sh:property [ sh:path skos:topConceptOf ; sh:minCount 1 ] ]
+    ) ;
+    sh:property [
+        sh:path skos:broader ;
+        sh:nodeKind sh:IRI ;
+        sh:class skos:Concept ;
+        sh:message "skos:broader doit pointer vers un concept du thésaurus." ;
+    ] ;
+    sh:property [
+        sh:path skos:exactMatch ;
+        sh:nodeKind sh:IRI ;
+        sh:message "skos:exactMatch doit pointer vers une IRI, pas un littéral." ;
+    ] ;
+    sh:property [
+        sh:path skos:closeMatch ;
+        sh:nodeKind sh:IRI ;
+        sh:message "skos:closeMatch doit pointer vers une IRI, pas un littéral." ;
+    ] .
+
+shapes:SchemaThesaurusShape a sh:NodeShape ;
+    sh:targetClass skos:ConceptScheme ;
+    sh:property [ sh:path dct:title ; sh:minCount 1 ;
+        sh:message "Le schéma doit avoir un titre (dct:title)." ] ;
+    sh:property [ sh:path dct:creator ; sh:minCount 1 ;
+        sh:message "Le schéma doit avoir au moins un créateur (dct:creator)." ] ;
+    sh:property [ sh:path dct:created ; sh:minCount 1 ; sh:datatype xsd:date ;
+        sh:message "Le schéma doit avoir une date de création de type xsd:date." ] ;
+    sh:property [ sh:path dct:license ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "Le schéma doit avoir une licence (IRI)." ] ;
+    sh:property [ sh:path skos:hasTopConcept ; sh:minCount 1 ;
+        sh:message "Le schéma doit déclarer au moins un concept de tête." ] .

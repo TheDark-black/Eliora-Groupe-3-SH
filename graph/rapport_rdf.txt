@@ -1,0 +1,9 @@
+Fichier produit : graph\eliora_g3_data.ttl
+Publications : 300
+Concepts de disciplines : 6
+Concepts de mots-clés : 1065 (dont 3 fusionnant plusieurs graphies)
+Blocs d'auteurs : 250
+Revues : 221
+Liens dcterms:subject : 1381
+Triplets écrits (comptés par le script) : 8375
+Vérification rdflib : fichier valide, 8375 triplets lus

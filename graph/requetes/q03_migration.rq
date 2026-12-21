@@ -1,0 +1,19 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# APPROXIMATION par libellés. Après alignement : ?c skos:broader* <concept « migration »>.
+SELECT DISTINCT ?discipline ?id ?titre ?mot_cle
+WHERE {
+  ?p dcterms:subject ?c ;
+     progres:discipline ?d ;
+     dcterms:identifier ?id ;
+     dcterms:title ?titre .
+  FILTER(!STRSTARTS(STR(?id), "http"))
+  ?d skos:prefLabel ?discipline .
+  ?c skos:prefLabel|skos:altLabel ?mot_cle .
+  FILTER(REGEX(STR(?mot_cle), "migrat|déplacé|deplace|mobilit|réfugi|refugi|exode|diaspora", "i"))
+}
+ORDER BY ?discipline ?id

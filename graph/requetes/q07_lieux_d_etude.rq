@@ -1,0 +1,15 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# APPROXIMATION : liste de lieux écrite à la main. Après alignement GeoNames, utiliser dcterms:spatial.
+SELECT ?lieu (COUNT(DISTINCT ?p) AS ?nb_publications)
+WHERE {
+  ?p dcterms:subject ?c .
+  ?c skos:prefLabel ?lieu .
+  FILTER(REGEX(STR(?lieu), "^(ouagadougou|bobo-dioulasso|perkoa|côte d.ivoire|koudougou|kaya|koupéla|niger|mali|afrique de l.ouest|burkina faso)$", "i"))
+}
+GROUP BY ?lieu
+ORDER BY DESC(?nb_publications)

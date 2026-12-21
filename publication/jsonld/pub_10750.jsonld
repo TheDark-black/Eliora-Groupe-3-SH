@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://progres.gov.bf/ujkz/publications/10750/details",
+  "url": "https://progres.gov.bf/ujkz/publications/10750/details",
+  "name": "Contraintes coloniales en Haute-Volta / Haute-Côte d’Ivoire et migrations de fuite en Gold Coast britannique",
+  "abstract": "La mise en oeuvre du colonialisme européen en Afrique a conduit à l’imposition de contraintes multiformes aux peuples dominés. Les servitudes coloniales en Haute-Volta française ont été à l’origine de la fuite massive de populations vers la Gold Coast anglaise. Durant la période 1932-1947, alors que la colonie de Haute-Volta était supprimée, ces migrations de fuite ont continué à partir de la Haute-Côte d’Ivoire, c’est-à-dire, la partie de l’ex Haute-Volta rattachée à la colonie de la Côte d’Ivoire. Elles sont le plus souvent, directement ou indirectement, liées à l’exploitation du capital humain. Pour des raisons diverses, la colonie britannique apparaissait comme un refuge. La différence de système d’administration semblait rendre la colonisation britannique plus douce que celle française et attirait de nombreux colonisés de la Haute-Volta en Gold Coast. Cette étude envisage d’analyser les servitudes de la colonisation française en Haute-Volta et le lien entre celles-ci et certaines migrations en Gold Coast. Il s’agit de s’intéresser à des migrations faites suivant des motivations particulières. À cet effet, nous privilégions l’exploitation de sources d’archives au Burkina Faso, au Ghana, en Côte d’Ivoire, au Sénégal et ailleurs. Les écrits sur la colonisation française, en particulier sur les thèmes des migrations, nous ont particulièrement intéressé. Nous présentons les résultats de cette étude sous deux angles : les contraintes de la colonisation française en Haute-Volta / Haute-Côte d’Ivoire d’une part, la fuite en Gold Coast britannique, une « solution » aux servitudes coloniales d’autre part.",
+  "inLanguage": "fr",
+  "datePublished": "2025",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "ProGRES",
+      "value": "10750"
+    }
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "identifier": "auteur_bloc_0d0c1d82b5d9"
+    }
+  ],
+  "keywords": [
+    "contraintes",
+    "colonisation",
+    "migration",
+    "fuite",
+    "Haute-Volta",
+    "Gold Coast"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/k_colonisation",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Colonization"
+        },
+        {
+          "@language": "fr",
+          "@value": "Colonisation"
+        }
+      ],
+      "termCode": "k_colonisation",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      },
+      "sameAs": [
+        "http://vocabularies.unesco.org/thesaurus/concept5612",
+        "https://ark.frantiq.fr/ark:/26678/pcrtxAZPiD2QHa",
+        "https://data.bnf.fr/ark:/12148/cb119596539",
+        "https://elsst.cessda.eu/id/7/da628178-ec66-43f3-85dc-09c971304780"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/k_migration",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Migration"
+        },
+        {
+          "@language": "fr",
+          "@value": "Migration"
+        }
+      ],
+      "termCode": "k_migration",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      },
+      "sameAs": [
+        "http://vocabularies.unesco.org/thesaurus/concept427",
+        "https://ark.frantiq.fr/ark:/26678/pcrtMqdYDvNdi0",
+        "https://data.bnf.fr/ark:/12148/cb11976014f",
+        "https://elsst.cessda.eu/id/7/9d9fa275-bb4c-450b-8126-0b1eeb2325c2"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/k_haute_volta",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Upper Volta"
+        },
+        {
+          "@language": "fr",
+          "@value": "Haute-Volta"
+        }
+      ],
+      "termCode": "k_haute_volta",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      },
+      "sameAs": [
+        "http://vocabularies.unesco.org/thesaurus/concept693",
+        "https://data.bnf.fr/ark:/12148/cb12307694g"
+      ]
+    }
+  ],
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Revue Akiri, Revue des sciences humaines et sociales, Lettres, Langues et Civilisations"
+  }
+}

@@ -1,0 +1,18 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Liste de langues à compléter ; ensuite à relier à Glottolog / ISO 639-3.
+SELECT DISTINCT ?id ?titre ?mot_cle
+WHERE {
+  ?p dcterms:subject ?c ;
+     dcterms:identifier ?id ;
+     dcterms:title ?titre .
+  FILTER(!STRSTARTS(STR(?id), "http"))
+  ?c skos:prefLabel|skos:altLabel ?mot_cle .
+  # Noms de langues reconnus en MOT ENTIER (pas de « bisa » dans « burkinabisation », ni de « dioula » dans « Dioulasso »)
+  FILTER(REGEX(STR(?mot_cle), "(^|[^a-zà-ÿ])(mooré|moore|dioula|dyula|fulfulde|peul|bisa|bissa|gourmanchéma|gulmancema|dagara|lobiri|nĩnkãrɛ|ninkare|nuni|sàmo|samo|langue maternelle|langues nationales)([^a-zà-ÿ]|$)", "i"))
+}
+ORDER BY ?id

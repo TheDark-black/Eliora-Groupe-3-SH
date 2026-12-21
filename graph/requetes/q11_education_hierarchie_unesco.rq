@@ -1,0 +1,20 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# REQUÊTE FÉDÉRÉE : la hiérarchie skos:broader vient du point SPARQL de l'UNESCO (accès Internet requis).
+# unesco:concept2 = « Éducation » (URI relevée à l'étape 2).
+SELECT ?mot_cle ?concept_unesco (COUNT(DISTINCT ?p) AS ?nb_publications)
+WHERE {
+  ?c skos:exactMatch|skos:closeMatch ?concept_unesco .
+  FILTER(STRSTARTS(STR(?concept_unesco), "http://vocabularies.unesco.org/thesaurus/"))
+  ?c skos:prefLabel ?mot_cle .
+  ?p dcterms:subject ?c .
+  SERVICE <https://vocabularies.unesco.org/sparql> {
+    ?concept_unesco skos:broader* <http://vocabularies.unesco.org/thesaurus/concept2> .
+  }
+}
+GROUP BY ?mot_cle ?concept_unesco
+ORDER BY DESC(?nb_publications)

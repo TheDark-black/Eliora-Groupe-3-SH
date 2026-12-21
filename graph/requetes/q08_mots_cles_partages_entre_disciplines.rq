@@ -1,0 +1,15 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?mot_cle (COUNT(DISTINCT ?d) AS ?nb_disciplines) (COUNT(DISTINCT ?p) AS ?nb_publications)
+WHERE {
+  ?p dcterms:subject ?c ;
+     progres:discipline ?d .
+  ?c skos:prefLabel ?mot_cle .
+}
+GROUP BY ?mot_cle
+HAVING (COUNT(DISTINCT ?d) > 1)
+ORDER BY DESC(?nb_disciplines) DESC(?nb_publications) ?mot_cle

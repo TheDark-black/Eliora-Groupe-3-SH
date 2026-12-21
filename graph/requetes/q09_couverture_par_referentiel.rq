@@ -1,0 +1,17 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# NÉCESSITE les alignements de l'étape 5 (skos:exactMatch, closeMatch, broadMatch, narrowMatch).
+# Tant qu'ils ne sont pas dans le graphe, cette requête renvoie 0 ligne.
+SELECT ?referentiel (COUNT(DISTINCT ?c) AS ?mots_cles_alignes)
+WHERE {
+  ?c a skos:Concept ;
+     skos:inScheme <http://example.org/eliora/g3/vocab/keyword> ;
+     skos:exactMatch|skos:closeMatch|skos:broadMatch|skos:narrowMatch ?cible .
+  BIND(REPLACE(STR(?cible), "^(https?://[^/]+/).*$", "$1") AS ?referentiel)
+}
+GROUP BY ?referentiel
+ORDER BY DESC(?mots_cles_alignes)

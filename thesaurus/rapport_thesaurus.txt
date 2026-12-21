@@ -1,0 +1,32 @@
+Rapport de contrôle du thésaurus SHS (pySHACL)
+
+Thésaurus : thesaurus\eliora_g3_shs_final.ttl (362 triplets)
+Formes : ontology\eliora_g3_thesaurus_shapes.ttl
+
+1) SHACL, thésaurus réel : conforme = True ; violations = 0
+
+2) Contrôles de structure :
+   concepts : 40
+   concepts de tête : 6
+   concepts sans parent (hors têtes) : 0
+   skos:broader vers un concept absent : 0
+   concepts pris dans un cycle de broader : 0
+   profondeur maximale de la hiérarchie : 2 niveau(x) sous les têtes
+   libellés préférés en double : 0
+   concepts avec définition : 8
+   skos:exactMatch : 77
+   skos:closeMatch : 11
+   skos:broadMatch : 0
+   skos:narrowMatch : 0
+
+3) Graphe de test volontairement faux : conforme = False ; violations = 11
+      2  prefLabel  Un concept doit avoir au plus un libellé préféré par langue (fr, en).
+      1  prefLabel  Un concept doit avoir un libellé préféré en anglais.
+      1  inScheme  Un concept doit appartenir à un schéma (skos:inScheme).
+      1  exactMatch  skos:exactMatch doit pointer vers une IRI, pas un littéral.
+      1  -  Node ex:c1 must conform to one or more shapes in [ sh:property [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:path skos:broader ] ] , [ sh:property [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:path skos:topConceptOf ] ]
+      1  title  Le schéma doit avoir un titre (dct:title).
+      1  creator  Le schéma doit avoir au moins un créateur (dct:creator).
+      1  created  Le schéma doit avoir une date de création de type xsd:date.
+      1  license  Le schéma doit avoir une licence (IRI).
+      1  hasTopConcept  Le schéma doit déclarer au moins un concept de tête.

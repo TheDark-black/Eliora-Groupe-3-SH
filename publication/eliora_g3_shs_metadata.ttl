@@ -1,0 +1,64 @@
+@prefix :        <http://example.org/eliora/g3/vocab/shs/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------------------------------------------------------
+# Métadonnées de publication du thésaurus ÉLIORA G3 (SHS)
+# Ce fichier s'ajoute à l'export Turtle de VocBench (voir
+# scripts/08a_fusion_metadonnees.py). Il ne contient aucune adresse
+# e-mail ni donnée personnelle autre que le nom des créateurs.
+# ---------------------------------------------------------------
+
+# Éditeur
+:org_ujkz a foaf:Organization ;
+    foaf:name "Université Joseph KI-ZERBO, département d'informatique"@fr ,
+              "Joseph KI-ZERBO University, Computer Science Department"@en .
+
+# Le thésaurus, vu comme vocabulaire (OWL) : version, dates, éditeur, conformité
+<http://example.org/eliora/g3/vocab/shs/> a owl:Ontology ;
+    owl:versionInfo "1.0.0" ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:modified "2026-12-13"^^xsd:date ;
+    dct:publisher :org_ujkz ;
+    dct:conformsTo <http://www.w3.org/TR/skos-reference/> ;
+    dct:source <https://github.com/TheDark-black/eliora-groupe-3-shs> .
+
+# Le schéma de concepts : mêmes informations, pour les outils qui lisent le schéma
+:schema_shs a skos:ConceptScheme ;
+    owl:versionInfo "1.0.0" ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:modified "2026-12-13"^^xsd:date ;
+    dct:publisher :org_ujkz ;
+    dct:conformsTo <http://www.w3.org/TR/skos-reference/> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+# Description DCAT : le thésaurus comme jeu de données
+:dataset a dcat:Dataset ;
+    dct:title "Thésaurus SHS ÉLIORA G3"@fr ,
+              "ÉLIORA G3 Humanities and Social Sciences Thesaurus"@en ;
+    dct:description "Thésaurus SKOS multilingue (français, anglais) des notions de sciences humaines et sociales extraites des publications de l'Université Joseph KI-ZERBO (ProGRES), aligné sur l'UNESCO, ELSST, RAMEAU et PACTOLS."@fr ,
+                    "Multilingual SKOS thesaurus (French, English) of humanities and social sciences notions drawn from Université Joseph KI-ZERBO publications (ProGRES), aligned with UNESCO, ELSST, RAMEAU and PACTOLS."@en ;
+    dct:creator "BELEMBOULLI Massahouda" , "ZOUGMORE Hubertine" , "KABORE Moise" ;
+    dct:publisher :org_ujkz ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:modified "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/fr> ,
+                 <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dct:conformsTo <http://www.w3.org/TR/skos-reference/> ;
+    dcat:version "1.0.0" ;
+    dcat:keyword "thésaurus"@fr , "SKOS"@en , "sciences humaines et sociales"@fr ,
+                 "Burkina Faso"@fr , "ProGRES"@en ;
+    dcat:landingPage <https://github.com/TheDark-black/eliora-groupe-3-shs> ;
+    dcat:distribution :distribution_turtle .
+
+:distribution_turtle a dcat:Distribution ;
+    dct:title "Thésaurus SHS ÉLIORA G3, version Turtle"@fr ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/TheDark-black/eliora-groupe-3-shs/main/thesaurus/eliora_g3_shs_final.ttl> .

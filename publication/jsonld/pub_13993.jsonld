@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://progres.gov.bf/ujkz/publications/13993/details",
+  "url": "https://progres.gov.bf/ujkz/publications/13993/details",
+  "name": "QUAND UNE VULNERABILITE ALIMENTE UNE AUTRE : LA SCOLARITE DES ELEVES DEPLACES INTERNES A L’EPREUVE DE LA PRECARITE SOCIOECONOMIQUE DES FAMILLES A OUAGADOUGOU",
+  "abstract": "Dans le contexte de crise sécuritaire au Burkina Faso, des milliers d’enfants se voient dénier le droit à l’éducation. Bien que l’Etat, avec l’aide de ses partenaires, ait mis en place un dispositif de continuité éducative, incluant la réintégration sans condition des élèves déplacés internes dans les établissements publics, ces élèves qui restent vulnérables sur le plan scolaire accumulent des difficultés allant de l’austérité des conditions d’apprentissage, aux mauvais résultats scolaires puis au départ prématuré de l’école. Cette recherche a pour objectif d’analyser les déterminants de la vulnérabilité scolaire de ces enfants en lien avec la précarité des conditions socioéconomiques de leurs parents en situation de déplacement forcé. L'étude qui se déroule dans la commune urbaine de Ouagadougou a fait recours à une méthode mixte pour y recueillir des données aussi bien quantitatives que qualitatives. L’analyse des résultats révèle que la perte d’activités génératrices de revenus et la précarité du logement mettent particulièrement les parents dans l'incapacité de satisfaire aux besoins primaires de leur famille et de couvrir les dépenses liées à la scolarisation ; condition indispensable au maintien scolaire des enfants. De plus, la faible intégration des parents et des enfants dans les communautés et établissements d’accueil alimente cette vulnérabilité scolaire. Une politique de tutorat, comprenant un accompagnement scolaire et familial, est envisagée comme solution palliative pour renforcer le maintien scolaire des élèves déplacés internes.",
+  "inLanguage": "fr",
+  "datePublished": "2026",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "ProGRES",
+      "value": "13993"
+    }
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "identifier": "auteur_bloc_c4984cd464a6"
+    }
+  ],
+  "keywords": [
+    "crise sécuritaire",
+    "déplacés internes",
+    "précarité socioéconomique",
+    "vulnérabilité scolaire",
+    "décrochage scolaire"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/c_eb969d01",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Security crisis"
+        },
+        {
+          "@language": "fr",
+          "@value": "Crise sécuritaire"
+        }
+      ],
+      "termCode": "c_eb969d01",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/k_deplaces_internes",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Internally displaced persons"
+        },
+        {
+          "@language": "fr",
+          "@value": "Déplacés internes"
+        }
+      ],
+      "termCode": "k_deplaces_internes",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      },
+      "sameAs": [
+        "http://vocabularies.unesco.org/thesaurus/concept8152"
+      ]
+    }
+  ],
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Revue Ivoirienne de Sociologie et de Sciences Sociales (RISS)"
+  }
+}

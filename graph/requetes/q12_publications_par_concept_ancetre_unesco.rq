@@ -1,0 +1,17 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+
+# Montée dans la hiérarchie : skos:broader+ relie chaque concept aligné à ses ancêtres.
+SELECT ?ancetre (COUNT(DISTINCT ?p) AS ?nb_publications) (GROUP_CONCAT(DISTINCT ?mot_cle; separator=" | ") AS ?mots_cles)
+WHERE {
+  ?c skos:exactMatch|skos:closeMatch ?concept ;
+     skos:prefLabel ?mot_cle .
+  FILTER(STRSTARTS(STR(?concept), "http://vocabularies.unesco.org/thesaurus/"))
+  ?p dcterms:subject ?c .
+  ?concept skos:broader+ ?a .
+  ?a skos:prefLabel ?ancetre .
+  FILTER(LANG(?ancetre) = "fr")
+}
+GROUP BY ?ancetre
+ORDER BY DESC(?nb_publications) ?ancetre

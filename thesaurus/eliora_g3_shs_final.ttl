@@ -1,0 +1,415 @@
+@prefix : <http://example.org/eliora/g3/vocab/shs/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+: a owl:Ontology ;
+    dct:conformsTo <http://www.w3.org/TR/skos-reference/> ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-13"^^xsd:date ;
+    dct:publisher :org_ujkz ;
+    dct:source <https://github.com/TheDark-black/eliora-groupe-3-shs> ;
+    dct:title "Thésaurus SHS ÉLIORA G3"@fr ;
+    owl:versionInfo "1.0.0" .
+
+:c_cantine_scolaire a skos:Concept ;
+    skos:broader :k_scolarisation ;
+    skos:definition "Dispositif de restauration des élèves dans les établissements scolaires, mis en place notamment pour favoriser la fréquentation de l'école."@fr ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "School canteen"@en,
+        "Cantine scolaire"@fr .
+
+:c_eb969d01 a skos:Concept ;
+    skos:broader :c_5dd6c14b ;
+    skos:definition "Situation d'insécurité prolongée liée aux violences armées et au terrorisme dans le contexte burkinabè, qui affecte les populations, leurs déplacements et leur accès aux services."@fr ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Security crisis"@en,
+        "Crise sécuritaire"@fr .
+
+:c_femmes_maraicheres a skos:Concept ;
+    skos:broader :c_5dd6c14b ;
+    skos:definition "Femmes pratiquant le maraîchage, c'est-à-dire la culture de légumes, comme source de revenus et d'alimentation."@fr ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Women market gardeners"@en,
+        "Femmes maraîchères"@fr .
+
+:c_migration_agricole a skos:Concept ;
+    skos:broader :k_migration ;
+    skos:definition "Déplacement de populations, souvent rurales, vers d'autres zones du pays ou de la sous-région pour des raisons liées à l'accès à la terre ou aux revenus agricoles."@fr ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Agricultural migration"@en,
+        "Migration agricole"@fr .
+
+:c_perkoa a skos:Concept ;
+    skos:broader :k_industrie_miniere ;
+    skos:definition "Site minier de zinc situé au Burkina Faso, objet de publications sur l'activité minière."@fr ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Perkoa"@en,
+        "Perkoa"@fr .
+
+:c_ressource_pastorale a skos:Concept ;
+    skos:broader :c_024a76b4 ;
+    skos:definition "Pâturages, points d'eau et autres ressources dont dépend l'élevage extensif."@fr ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Pastoral resource"@en,
+        "Ressource pastorale"@fr .
+
+:dataset a dcat:Dataset ;
+    dct:conformsTo <http://www.w3.org/TR/skos-reference/> ;
+    dct:creator "BELEMBOULLI Massahouda",
+        "KABORE Moise",
+        "ZOUGMORE Hubertine" ;
+    dct:description "Multilingual SKOS thesaurus (French, English) of humanities and social sciences notions drawn from Université Joseph KI-ZERBO publications (ProGRES), aligned with UNESCO, ELSST, RAMEAU and PACTOLS."@en,
+        "Thésaurus SKOS multilingue (français, anglais) des notions de sciences humaines et sociales extraites des publications de l'Université Joseph KI-ZERBO (ProGRES), aligné sur l'UNESCO, ELSST, RAMEAU et PACTOLS."@fr ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en>,
+        <http://id.loc.gov/vocabulary/iso639-1/fr> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-13"^^xsd:date ;
+    dct:publisher :org_ujkz ;
+    dct:title "ÉLIORA G3 Humanities and Social Sciences Thesaurus"@en,
+        "Thésaurus SHS ÉLIORA G3"@fr ;
+    dcat:distribution :distribution_turtle ;
+    dcat:keyword "ProGRES"@en,
+        "SKOS"@en,
+        "Burkina Faso"@fr,
+        "sciences humaines et sociales"@fr,
+        "thésaurus"@fr ;
+    dcat:landingPage <https://github.com/TheDark-black/eliora-groupe-3-shs> ;
+    dcat:version "1.0.0" .
+
+:k_apprentissage a skos:Concept ;
+    skos:broader :c_eb62f44d ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept5>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtTZPw2xONOA>,
+        <https://data.bnf.fr/ark:/12148/cb159423983>,
+        <https://elsst.cessda.eu/id/7/c92e9956-c1cc-4704-8569-ef3f53e23c07> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Learning"@en,
+        "Apprentissage"@fr .
+
+:k_changement_climatique a skos:Concept ;
+    skos:broader :c_6829928f ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept4559>,
+        <https://ark.frantiq.fr/ark:/26678/crtay4Tk8BKhy>,
+        <https://data.bnf.fr/ark:/12148/cb11958087q>,
+        <https://elsst.cessda.eu/id/7/cf7d9c00-73ad-46f2-baa5-a083e6bb3f35> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Climate change"@en,
+        "Changement climatique"@fr .
+
+:k_colonisation a skos:Concept ;
+    skos:broader :c_33b29cef ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept5612>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtxAZPiD2QHa>,
+        <https://data.bnf.fr/ark:/12148/cb119596539>,
+        <https://elsst.cessda.eu/id/7/da628178-ec66-43f3-85dc-09c971304780> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Colonization"@en,
+        "Colonisation"@fr .
+
+:k_contraception a skos:Concept ;
+    skos:broader :c_4c43dea2 ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept1012>,
+        <https://data.bnf.fr/ark:/12148/cb119413640>,
+        <https://elsst.cessda.eu/id/7/2640c4e1-53a3-40be-8562-0998eb3a1b2f> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Contraception"@en,
+        "Contraception"@fr .
+
+:k_decolonisation a skos:Concept ;
+    skos:broader :c_33b29cef ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept5613>,
+        <https://ark.frantiq.fr/ark:/26678/pcrt211hfqht06>,
+        <https://data.bnf.fr/ark:/12148/cb119671947>,
+        <https://elsst.cessda.eu/id/7/edf898d3-0039-4fdc-ade6-9893539fba87> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Decolonization"@en,
+        "Décolonisation"@fr .
+
+:k_deplaces_internes a skos:Concept ;
+    skos:broader :c_5dd6c14b ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept8152> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Internally displaced persons"@en,
+        "Déplacés internes"@fr .
+
+:k_education a skos:Concept ;
+    skos:broader :c_eb62f44d ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept2>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtgkti2gYbdf>,
+        <https://data.bnf.fr/ark:/12148/cb13318807v>,
+        <https://elsst.cessda.eu/id/7/c5310e73-4a7f-4ef6-b8d4-6fe62cef9281> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Education"@en,
+        "Éducation"@fr .
+
+:k_enseignement a skos:Concept ;
+    skos:broader :c_eb62f44d ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept82>,
+        <https://ark.frantiq.fr/ark:/26678/pcrt9vNUqRWTWt>,
+        <https://data.bnf.fr/ark:/12148/cb11934463f>,
+        <https://elsst.cessda.eu/id/7/f580f88b-a7f4-4d86-aeea-d337c0cff161> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Teaching"@en,
+        "Enseignement"@fr .
+
+:k_etalement_urbain a skos:Concept ;
+    skos:broader :c_6829928f ;
+    skos:exactMatch <https://data.bnf.fr/ark:/12148/cb119337542> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Urban sprawl"@en,
+        "Étalement urbain"@fr .
+
+:k_ethnolinguistique a skos:Concept ;
+    skos:broader :c_f2c8474d ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept6988>,
+        <https://data.bnf.fr/ark:/12148/cb119353502> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Ethnolinguistics"@en,
+        "Ethnolinguistique"@fr .
+
+:k_haute_volta a skos:Concept ;
+    skos:broader :c_33b29cef ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept693>,
+        <https://data.bnf.fr/ark:/12148/cb12307694g> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Upper Volta"@en,
+        "Haute-Volta"@fr .
+
+:k_langue a skos:Concept ;
+    skos:broader :c_f2c8474d ;
+    skos:closeMatch <https://data.bnf.fr/ark:/12148/cb11994829m> ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept308>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtNwts7RrSZO>,
+        <https://elsst.cessda.eu/id/7/423c5b40-40a7-4cf1-af4e-cea93cfbe002> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Language"@en,
+        "Langue"@fr .
+
+:k_langue_maternelle a skos:Concept ;
+    skos:broader :c_4c43dea2 ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept13214>,
+        <https://data.bnf.fr/ark:/12148/cb180442745>,
+        <https://elsst.cessda.eu/id/7/b06d3a6d-ec7c-4a17-90e1-c66112437e5f> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Mother tongue"@en,
+        "Langue maternelle"@fr .
+
+:k_lecture a skos:Concept ;
+    skos:broader :c_eb62f44d ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept5827>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtSV5xQaZfqy>,
+        <https://data.bnf.fr/ark:/12148/cb119656766>,
+        <https://elsst.cessda.eu/id/7/9151aa6c-5192-450d-9187-3662536d7a94> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Reading"@en,
+        "Lecture"@fr .
+
+:k_litterature_burkinabe a skos:Concept ;
+    skos:broader :c_f2c8474d ;
+    skos:closeMatch <http://vocabularies.unesco.org/thesaurus/concept1612> ;
+    skos:exactMatch <https://data.bnf.fr/ark:/12148/cb122592743> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Burkinabè literature"@en,
+        "Littérature burkinabè"@fr .
+
+:k_medersa a skos:Concept ;
+    skos:broader :c_33b29cef ;
+    skos:exactMatch <https://ark.frantiq.fr/ark:/26678/pcrtBdWBIuvVKs>,
+        <https://data.bnf.fr/ark:/12148/cb12509548v> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Madrasa"@en,
+        "Médersa"@fr .
+
+:k_menage a skos:Concept ;
+    skos:broader :c_5dd6c14b ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept10702>,
+        <https://data.bnf.fr/ark:/12148/cb13318335q>,
+        <https://elsst.cessda.eu/id/7/8a80f878-851c-4f47-a451-a8fe75b81aad> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Household"@en,
+        "Ménage"@fr .
+
+:k_mobilite a skos:Concept ;
+    skos:broader :c_6829928f ;
+    skos:closeMatch <http://vocabularies.unesco.org/thesaurus/concept5888>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtT9sokPYolS>,
+        <https://data.bnf.fr/ark:/12148/cb16142024g> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Mobility"@en,
+        "Mobilité"@fr .
+
+:k_mobilite_urbaine a skos:Concept ;
+    skos:broader :c_6829928f ;
+    skos:closeMatch <http://vocabularies.unesco.org/thesaurus/concept15714> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Urban mobility"@en,
+        "Mobilité urbaine"@fr .
+
+:k_mortalite a skos:Concept ;
+    skos:broader :c_4c43dea2 ;
+    skos:closeMatch <https://elsst.cessda.eu/id/7/dcd368c4-512d-4804-935f-bee93db0bf73> ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept7468>,
+        <https://ark.frantiq.fr/ark:/26678/pcrt15aHZfFFrw>,
+        <https://data.bnf.fr/ark:/12148/cb119563187> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Mortality"@en,
+        "Mortalité"@fr .
+
+:k_mortalite_des_moins_de_cinq_ans a skos:Concept ;
+    skos:broader :c_4c43dea2 ;
+    skos:closeMatch <http://vocabularies.unesco.org/thesaurus/concept5070>,
+        <https://elsst.cessda.eu/id/7/44c1bd74-291f-4f5c-b2b3-8065ec3c66f8> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Under-five mortality"@en,
+        "Mortalité des moins de cinq ans"@fr .
+
+:k_sociolinguistique a skos:Concept ;
+    skos:broader :c_f2c8474d ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept313>,
+        <https://data.bnf.fr/ark:/12148/cb11933281k>,
+        <https://elsst.cessda.eu/id/7/cf1f4193-cf25-4e0f-aa64-d85ceeaebbd5> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Sociolinguistics"@en,
+        "Sociolinguistique"@fr .
+
+:k_stylistique a skos:Concept ;
+    skos:broader :c_f2c8474d ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept10286>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtYwa01IgGQF>,
+        <https://data.bnf.fr/ark:/12148/cb17808897v> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Stylistics"@en,
+        "Stylistique"@fr .
+
+:k_urbanisation a skos:Concept ;
+    skos:broader :c_6829928f ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept11996>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtPPPS9ErMrW>,
+        <https://data.bnf.fr/ark:/12148/cb11933740c>,
+        <https://elsst.cessda.eu/id/7/3e4c971a-41c4-4768-9516-52150fbb4617> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Urbanization"@en,
+        "Urbanisation"@fr .
+
+:c_024a76b4 a skos:Concept ;
+    skos:broader :c_6829928f ;
+    skos:definition "Système de production qui associe l'agriculture et l'élevage au sein d'un même territoire ou d'un même ménage."@fr ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Agropastoralism"@en,
+        "Agropastoralisme"@fr .
+
+:distribution_turtle a dcat:Distribution ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Thésaurus SHS ÉLIORA G3, version Turtle"@fr ;
+    dcat:downloadURL <https://raw.githubusercontent.com/TheDark-black/eliora-groupe-3-shs/main/thesaurus/eliora_g3_shs_final.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+:k_industrie_miniere a skos:Concept ;
+    skos:broader :c_5dd6c14b ;
+    skos:closeMatch <https://ark.frantiq.fr/ark:/26678/pcrtuVBFofOdjD> ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept614>,
+        <https://data.bnf.fr/ark:/12148/cb11944497z>,
+        <https://elsst.cessda.eu/id/7/7f5348f5-cf4e-43b8-8e7a-b57f3e0182fc> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Mining industry"@en,
+        "Industrie minière"@fr .
+
+:k_migration a skos:Concept ;
+    skos:broader :c_4c43dea2 ;
+    skos:definition "Déplacement de personnes d'un lieu à un autre, temporaire ou durable, à l'intérieur d'un pays ou entre pays."@fr ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept427>,
+        <https://ark.frantiq.fr/ark:/26678/pcrtMqdYDvNdi0>,
+        <https://data.bnf.fr/ark:/12148/cb11976014f>,
+        <https://elsst.cessda.eu/id/7/9d9fa275-bb4c-450b-8126-0b1eeb2325c2> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Migration"@en,
+        "Migration"@fr .
+
+:k_scolarisation a skos:Concept ;
+    skos:broader :c_eb62f44d ;
+    skos:closeMatch <https://data.bnf.fr/ark:/12148/cb17140973t> ;
+    skos:exactMatch <http://vocabularies.unesco.org/thesaurus/concept1114>,
+        <https://elsst.cessda.eu/id/7/190aedc1-eaa0-4253-8fa5-b391cd23a1bf> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Schooling"@en,
+        "Scolarisation"@fr .
+
+:org_ujkz a foaf:Organization ;
+    foaf:name "Joseph KI-ZERBO University, Computer Science Department"@en,
+        "Université Joseph KI-ZERBO, département d'informatique"@fr .
+
+:c_33b29cef a skos:Concept ;
+    skos:altLabel "Histoire & Archéologie"@fr ;
+    skos:exactMatch <http://example.org/eliora/g3/vocab/discipline/histoire-archeologie-4eea00> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "History"@en,
+        "Histoire"@fr ;
+    skos:topConceptOf :schema_shs .
+
+:c_4c43dea2 a skos:Concept ;
+    skos:exactMatch <http://example.org/eliora/g3/vocab/discipline/demographie-68a84a> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Demography"@en,
+        "Démographie"@fr ;
+    skos:topConceptOf :schema_shs .
+
+:c_5dd6c14b a skos:Concept ;
+    skos:exactMatch <http://example.org/eliora/g3/vocab/discipline/sociologie-e0e465> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Sociology"@en,
+        "Sociologie"@fr ;
+    skos:topConceptOf :schema_shs .
+
+:c_eb62f44d a skos:Concept ;
+    skos:exactMatch <http://example.org/eliora/g3/vocab/discipline/sciences-de-l-education-dd3965> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Education sciences"@en,
+        "Sciences de l'éducation"@fr ;
+    skos:topConceptOf :schema_shs .
+
+:c_f2c8474d a skos:Concept ;
+    skos:exactMatch <http://example.org/eliora/g3/vocab/discipline/langues-et-litteratures-b10ffd> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Languages and literatures"@en,
+        "Langues et littératures"@fr ;
+    skos:topConceptOf :schema_shs .
+
+:c_6829928f a skos:Concept ;
+    skos:exactMatch <http://example.org/eliora/g3/vocab/discipline/geographie-161990> ;
+    skos:inScheme :schema_shs ;
+    skos:prefLabel "Geography"@en,
+        "Géographie"@fr ;
+    skos:topConceptOf :schema_shs .
+
+:schema_shs a skos:ConceptScheme ;
+    dct:conformsTo <http://www.w3.org/TR/skos-reference/> ;
+    dct:created "2026-12-10"^^xsd:date ;
+    dct:creator "BELEMBOULLI Massahouda",
+        "KABORE Moise",
+        "ZOUGMORE Hubertine" ;
+    dct:description "Thésaurus des sciences humaines et sociales du groupe G3 : 6 disciplines, mots-clés alignés sur UNESCO, ELSST, RAMEAU et PACTOLS, et notions locales de la recherche burkinabè."@fr ;
+    dct:issued "2026-12-13"^^xsd:date ;
+    dct:language <http://id.loc.gov/vocabulary/iso639-1/en>,
+        <http://id.loc.gov/vocabulary/iso639-1/fr> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-13"^^xsd:date ;
+    dct:publisher :org_ujkz ;
+    dct:title "ELIORA G3 SHS thesaurus"@en,
+        "Thésaurus SHS ÉLIORA G3"@fr ;
+    owl:versionInfo "1.0.0" ;
+    skos:hasTopConcept :c_33b29cef,
+        :c_4c43dea2,
+        :c_5dd6c14b,
+        :c_6829928f,
+        :c_eb62f44d,
+        :c_f2c8474d ;
+    skos:prefLabel "Humanities and Social Sciences"@en,
+        "Sciences humaines et sociales"@fr .
+

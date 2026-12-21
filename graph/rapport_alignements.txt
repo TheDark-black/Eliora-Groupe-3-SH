@@ -1,0 +1,10 @@
+Fichier produit : graph\eliora_g3_alignements.ttl
+Alignements : 86
+  ELSST    closeMatch  2
+  ELSST    exactMatch  17
+  PACTOLS  closeMatch  2
+  PACTOLS  exactMatch  14
+  RAMEAU   closeMatch  3
+  RAMEAU   exactMatch  22
+  UNESCO   closeMatch  4
+  UNESCO   exactMatch  22

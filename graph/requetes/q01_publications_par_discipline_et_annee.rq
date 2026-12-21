@@ -1,0 +1,15 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Les disciplines sont celles de ProGRES ; elles seront remplacées par le schéma aligné sur OECD FORD.
+SELECT ?discipline ?annee (COUNT(DISTINCT ?p) AS ?nb_publications)
+WHERE {
+  ?p progres:discipline ?d ;
+     dcterms:issued ?annee .
+  ?d skos:prefLabel ?discipline .
+}
+GROUP BY ?discipline ?annee
+ORDER BY ?discipline ?annee

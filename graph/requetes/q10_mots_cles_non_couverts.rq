@@ -1,0 +1,16 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# NÉCESSITE les alignements de l'étape 5 : avant eux, tous les mots-clés sont listés comme « non couverts ».
+SELECT ?mot_cle (COUNT(DISTINCT ?p) AS ?nb_publications)
+WHERE {
+  ?p dcterms:subject ?c .
+  ?c skos:prefLabel ?mot_cle .
+  FILTER NOT EXISTS { ?c skos:exactMatch|skos:closeMatch|skos:broadMatch|skos:narrowMatch ?x }
+}
+GROUP BY ?mot_cle
+HAVING (COUNT(DISTINCT ?p) >= 3)
+ORDER BY DESC(?nb_publications) ?mot_cle

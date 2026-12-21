@@ -1,0 +1,95 @@
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix eliora: <https://w3id.org/eliora/g3/> .
+
+# ---------- Éditeur ----------
+eliora:publisher a foaf:Organization ;
+    foaf:name "Université Joseph KI-ZERBO (UJKZ), Master 2 ILSII" .
+
+# ---------- Catalogue ----------
+eliora:catalog a dcat:Catalog ;
+    dct:title "Catalogue ÉLIORA G3 SHS"@fr , "ELIORA G3 SHS catalogue"@en ;
+    dct:description "Jeux de données, ontologie et thésaurus produits par le groupe G3 (sciences humaines et sociales) à partir de la base ProGRES."@fr ;
+    dct:publisher eliora:publisher ;
+    dct:issued "2026-12-11"^^xsd:date ;
+    dct:modified "2026-12-19"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/FRA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    foaf:homepage <https://github.com/TheDark-black/eliora-groupe-3-shs> ;
+    dcat:dataset eliora:dataset-graphe , eliora:dataset-ontologie , eliora:dataset-thesaurus .
+
+# ---------- Jeu 1 : graphe de données ----------
+eliora:dataset-graphe a dcat:Dataset ;
+    dct:identifier "eliora-g3-graphe" ;
+    dct:title "Graphe RDF des publications SHS de ProGRES (G3)"@fr ;
+    dct:description "300 fiches de publications SHS de ProGRES (UJKZ) transformées en graphe RDF (environ 8 375 triplets), typées avec FaBiO et décrites avec Dublin Core Terms, FOAF, W3C ORG et SKOS."@fr ;
+    dct:creator "BELEMBOULLI Massahouda" , "ZOUGMORE Hubertine" , "KABORE Moise" ;
+    dct:publisher eliora:publisher ;
+    dct:issued "2026-12-11"^^xsd:date ;
+    dct:modified "2026-12-19"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/FRA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source <https://progres.gov.bf/> ;
+    dcat:keyword "ProGRES"@fr , "SHS"@fr , "publications scientifiques"@fr , "RDF"@en , "SKOS"@en , "FAIR"@en ;
+    dcat:distribution eliora:dist-graphe-ttl .
+
+eliora:dist-graphe-ttl a dcat:Distribution ;
+    dct:title "Graphe de données (Turtle)"@fr ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcat:accessURL <https://github.com/TheDark-black/eliora-groupe-3-shs> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+# ---------- Jeu 2 : ontologie ----------
+eliora:dataset-ontologie a dcat:Dataset ;
+    dct:identifier "eliora-g3-ontologie" ;
+    dct:title "ÉLIORA G3 – Ontologie des publications ProGRES"@fr ;
+    dct:description "Ontologie qui réutilise six vocabulaires existants (SKOS, FOAF, W3C ORG, PROV-O, FaBiO, Dublin Core Terms) et n'ajoute que deux éléments."@fr ;
+    dct:creator "BELEMBOULLI Massahouda" , "ZOUGMORE Hubertine" , "KABORE Moise" ;
+    dct:publisher eliora:publisher ;
+    dct:issued "2026-12-11"^^xsd:date ;
+    dct:modified "2026-12-19"^^xsd:date ;
+    dct:hasVersion "0.1" ;
+    dct:language <http://publications.europa.eu/resource/authority/language/FRA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:keyword "ontologie"@fr , "OWL"@en , "FaBiO"@en ;
+    dcat:distribution eliora:dist-ontologie-owl , eliora:dist-ontologie-doc .
+
+eliora:dist-ontologie-owl a dcat:Distribution ;
+    dct:title "Ontologie (OWL/RDF-XML)"@fr ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_XML> ;
+    dcat:accessURL <https://w3id.org/eliora/g3> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+eliora:dist-ontologie-doc a dcat:Distribution ;
+    dct:title "Documentation WIDOCO (HTML)"@fr ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dcat:accessURL <https://w3id.org/eliora/g3> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+# ---------- Jeu 3 : thésaurus ----------
+eliora:dataset-thesaurus a dcat:Dataset ;
+    dct:identifier "eliora-g3-thesaurus-shs" ;
+    dct:title "Thésaurus SHS ÉLIORA G3"@fr ;
+    dct:description "Thésaurus SKOS de 40 concepts (6 disciplines, mots-clés alignés, concepts propres à la recherche burkinabè), construit dans VocBench et aligné sur le Thésaurus de l'UNESCO, ELSST, RAMEAU et PACTOLS."@fr ;
+    dct:creator "BELEMBOULLI Massahouda" , "ZOUGMORE Hubertine" , "KABORE Moise" ;
+    dct:publisher eliora:publisher ;
+    dct:issued "2026-12-11"^^xsd:date ;
+    dct:modified "2026-12-19"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/FRA> , <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core> ;
+    dcat:keyword "thésaurus"@fr , "SKOS"@en , "VocBench"@en , "alignement"@fr ;
+    dcat:distribution eliora:dist-thesaurus-ttl .
+
+eliora:dist-thesaurus-ttl a dcat:Distribution ;
+    dct:title "Thésaurus (Turtle, export VocBench)"@fr ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcat:accessURL <https://github.com/TheDark-black/eliora-groupe-3-shs> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .

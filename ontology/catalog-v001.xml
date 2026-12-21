@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="Imports Wizard Entry" name="http://purl.org/spar/fabio/2026-11-09" uri="http://purl.org/spar/fabio"/>
+    <uri id="Imports Wizard Entry" name="http://www.w3.org/ns/prov-o-20130430" uri="http://www.w3.org/ns/prov-o"/>
+    <uri id="Imports Wizard Entry" name="http://www.w3.org/ns/org#" uri="http://www.w3.org/ns/org"/>
+    <uri id="Imports Wizard Entry" name="http://xmlns.com/foaf/0.1/" uri="http://xmlns.com/foaf/spec/index.rdf"/>
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public">
+        <uri id="Automatically generated entry, Timestamp=1796813035936" name="http://www.semanticweb.org/dell/ontologies/2026/10/untitled-ontology-9/" uri="eliora_g3.owl"/>
+    </group>
+</catalog>

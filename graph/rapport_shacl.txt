@@ -1,0 +1,17 @@
+Rapport de validation SHACL (pySHACL)
+
+Formes : ontology\eliora_g3_shapes.ttl
+Données : 8461 triplets
+
+1) Données réelles : conforme = True ; violations = 0
+
+2) Graphe de test volontairement faux : conforme = False ; violations = 10
+       2  subject  Un sujet (dcterms:subject) doit être un concept SKOS identifié par une IRI.
+       1  title  Une publication doit avoir exactement un titre (dcterms:title), de type littéral.
+       1  issued  L'année (dcterms:issued) doit être unique et de type xsd:gYear.
+       1  ontology#discipline  Une publication doit avoir une seule discipline (progres:discipline), de type skos:Concept.
+       1  language  La langue (dcterms:language) doit être une IRI Lexvo ISO 639-3.
+       1  -  Un bloc d'auteurs doit avoir une IRI contenant auteur_bloc_ (identifiant anonymisé du corpus).
+       1  core#prefLabel  Un concept doit avoir au moins un libellé préféré, et un seul par langue.
+       1  core#inScheme  Un concept doit appartenir à un schéma (skos:inScheme).
+       1  core#exactMatch  skos:exactMatch doit pointer vers une IRI.

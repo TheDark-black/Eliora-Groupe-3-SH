@@ -1,0 +1,51 @@
+﻿id,mot_cle,referentiel,concept_propose,uri,relation_proposee,jugement
+1,mobilité,UNESCO,transport urbain,http://vocabularies.unesco.org/thesaurus/concept5888,skos:closeMatch,proche
+2,éducation,UNESCO,education,http://vocabularies.unesco.org/thesaurus/concept2,skos:exactMatch,correct
+3,apprentissage,RAMEAU,apprentissage,https://data.bnf.fr/ark:/12148/cb159423983,skos:exactMatch,correct
+4,colonisation,RAMEAU,Colonisation,https://data.bnf.fr/ark:/12148/cb119596539,skos:exactMatch,correct
+5,enseignement,ELSST,enseignement,https://elsst.cessda.eu/id/7/f580f88b-a7f4-4d86-aeea-d337c0cff161,skos:exactMatch,correct
+6,industrie minière,ELSST,industrie minière,https://elsst.cessda.eu/id/7/7f5348f5-cf4e-43b8-8e7a-b57f3e0182fc,skos:exactMatch,correct
+7,résilience,UNESCO,Resilience,http://vocabularies.unesco.org/thesaurus/concept17111,skos:exactMatch,correct
+8,lecture,RAMEAU,Lecture,https://data.bnf.fr/ark:/12148/cb119656766,skos:exactMatch,correct
+9,ménage,UNESCO,Ménage,http://vocabularies.unesco.org/thesaurus/concept10702,skos:exactMatch,correct
+10,urban mobility,UNESCO,Transport public,http://vocabularies.unesco.org/thesaurus/concept15714,skos:closeMatch,proche
+11,éducation,RAMEAU,éducation,https://data.bnf.fr/ark:/12148/cb13318807v,skos:exactMatch,correct
+12,éducation,ELSST,education,https://elsst.cessda.eu/id/7/c5310e73-4a7f-4ef6-b8d4-6fe62cef9281,skos:exactMatch,correct
+13,ménage,ELSST,Ménage,https://elsst.cessda.eu/id/7/8a80f878-851c-4f47-a451-a8fe75b81aad,skos:exactMatch,correct
+14,koudougou,RAMEAU,Koudougou (Burkina Faso),http://catalogue.bnf.fr/ark:/12148/cb11968198v,skos:exactMatch,correct
+15,enseignement,PACTOLS,enseignement,https://ark.frantiq.fr/ark:/26678/pcrt9vNUqRWTWt,skos:exactMatch,correct
+16,attitudes,UNESCO,Attitude,http://vocabularies.unesco.org/thesaurus/concept385,skos:exactMatch,correct
+17,ethnolinguistique,UNESCO,ethnolinguistique,http://vocabularies.unesco.org/thesaurus/concept6988,skos:exactMatch,correct
+18,urbanisation,UNESCO,urbanisation,http://vocabularies.unesco.org/thesaurus/concept11996,skos:exactMatch,correct
+19,ziniaré,RAMEAU,Ziniaré (Burkina Faso),http://catalogue.bnf.fr/ark:/12148/cb15604483g,skos:exactMatch,correct
+20,enseignement,UNESCO,enseignement,http://vocabularies.unesco.org/thesaurus/concept82,skos:exactMatch,correct
+21,identité,UNESCO,Identité,http://vocabularies.unesco.org/thesaurus/concept12147,skos:exactMatch,correct
+22,mortality,PACTOLS,mortalité,https://ark.frantiq.fr/ark:/26678/pcrt15aHZfFFrw,skos:exactMatch,correct
+23,stylistique,RAMEAU,Style littéraire,https://data.bnf.fr/ark:/12148/cb17808897v,skos:exactMatch,proche
+24,immigration,ELSST,IMMIGRATION,https://elsst.cessda.eu/id/7/ebf35305-df80-4770-8bfe-2311389c5331,skos:exactMatch,correct
+25,université,UNESCO,Université,http://vocabularies.unesco.org/thesaurus/concept1061,skos:exactMatch,correct
+26,burkina faso,UNESCO,Burkina Faso,http://vocabularies.unesco.org/thesaurus/concept693,skos:exactMatch,correct
+27,écoles primaires,ELSST,ÉCOLES PRIMAIRES,https://elsst.cessda.eu/id/7/7ced7f1e-e766-4559-93fc-cfa0d9e37629,skos:exactMatch,correct
+28,violence,PACTOLS,violence,https://ark.frantiq.fr/ark:/26678/pcrtaXHZy6qadS,skos:exactMatch,correct
+29,contraception,ELSST,contraception,https://elsst.cessda.eu/id/7/2640c4e1-53a3-40be-8562-0998eb3a1b2f,skos:exactMatch,correct
+30,sociolinguistics,RAMEAU,sociolinguistique,https://data.bnf.fr/ark:/12148/cb11933281k,skos:exactMatch,correct
+31,étalement urbain,RAMEAU,Croissance urbaine,https://data.bnf.fr/ark:/12148/cb119337542,skos:exactMatch,proche
+32,culture,PACTOLS,culture,https://ark.frantiq.fr/ark:/26678/pcrtuQw1K0XBDB,skos:exactMatch,proche
+33,décolonisation,UNESCO,décolonisation,http://vocabularies.unesco.org/thesaurus/concept5613,skos:exactMatch,correct
+34,contraception,UNESCO,contraception,http://vocabularies.unesco.org/thesaurus/concept1012,skos:exactMatch,correct
+35,résilience,ELSST,RÉSILIENCE,https://elsst.cessda.eu/id/7/12653f14-c0de-4228-9837-a6d0f6d5df82,skos:exactMatch,correct
+36,médersa,PACTOLS,médersa,https://ark.frantiq.fr/ark:/26678/pcrtBdWBIuvVKs,skos:exactMatch,correct
+37,histoire,UNESCO,histoire,http://vocabularies.unesco.org/thesaurus/concept302,skos:exactMatch,correct
+38,migration,PACTOLS,migration,https://ark.frantiq.fr/ark:/26678/pcrtMqdYDvNdi0,skos:exactMatch,correct
+39,migration,ELSST,Migration,https://elsst.cessda.eu/id/7/9d9fa275-bb4c-450b-8126-0b1eeb2325c2,skos:exactMatch,correct
+40,climate change,RAMEAU,changement climatique,https://data.bnf.fr/ark:/12148/cb11958087q,skos:exactMatch,correct
+41,migration,RAMEAU,migration,https://data.bnf.fr/ark:/12148/cb11976014f,skos:exactMatch,correct
+42,gestion,ELSST,GESTION,https://elsst.cessda.eu/id/7/dcad20a6-966d-436d-a482-b01e81e14641,skos:exactMatch,correct
+43,gestion,UNESCO,Gestion,http://vocabularies.unesco.org/thesaurus/concept670,skos:exactMatch,correct
+44,langue maternelle,ELSST,langue maternelle,https://elsst.cessda.eu/id/7/b06d3a6d-ec7c-4a17-90e1-c66112437e5f,skos:exactMatch,correct
+45,déplacés internes,UNESCO,"Displaced persons, IDP, internally displaced persons",http://vocabularies.unesco.org/thesaurus/concept8152,skos:exactMatch,correct
+46,crise sécuritaire,RAMEAU,Violence politique,http://catalogue.bnf.fr/ark:/12148/cb12534189r,skos:closeMatch,proche
+47,scolarisation,RAMEAU,Projets personnalises de scolarisation,https://data.bnf.fr/ark:/12148/cb17140973t,skos:closeMatch,faux
+48,enseignement,RAMEAU,enseignement,https://data.bnf.fr/ark:/12148/cb11934463f,skos:exactMatch,correct
+49,apprentissage,UNESCO,apprentissage,http://vocabularies.unesco.org/thesaurus/concept5,skos:exactMatch,correct
+50,terrorisme,ELSST,TERRORISME,https://elsst.cessda.eu/id/7/d21e665a-7c1f-41ac-8609-88b6817c1ca3,skos:exactMatch,correct

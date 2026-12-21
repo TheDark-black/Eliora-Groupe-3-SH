@@ -1,0 +1,8 @@
+# Étape 1 : nettoyage et statistiques
+pandas
+
+# Étape 6 : transformation en RDF
+rdflib
+
+# Étape 7 : validation SHACL
+pyshacl

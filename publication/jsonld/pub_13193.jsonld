@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://progres.gov.bf/ujkz/publications/13193/details",
+  "url": "https://progres.gov.bf/ujkz/publications/13193/details",
+  "name": "Le règne animal comme vecteur d'éducation dans les proverbes africains",
+  "abstract": "Le proverbe s’inscrit dans un code communicationnel où la parole est stylisée et transformée afin de transmettre efficacement un message. La forme métaphorique du proverbe repose sur l’exploitation d’images concrètes et abstraites qui entourent le performateur. Dans ce contexte, les animaux sont perçus comme des avatars de l’homme, permettant de comprendre ce dernier et ses relations avec autrui. Quelles peuvent être les fonctions sociales du proverbe et dans quel contexte l’énonce-t-on ? L’objectif principal est de mettre en exergue la dimension pédagogique du proverbe. L’hypothèse formulée est que le proverbe constitue un moyen allégorique de transmission des préceptes et des valeurs morales dans la société. L’ethnolinguistique appliquée aux proverbes san a abouti aux résultats selon lesquels le proverbe remplit une fonction pragmatique, pédagogique.",
+  "inLanguage": "fr",
+  "datePublished": "2025",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "ProGRES",
+      "value": "13193"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "doi",
+      "value": "10.64707/revstlsh.v41i2%20(1).2008"
+    }
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "identifier": "auteur_bloc_40401f42afa9"
+    }
+  ],
+  "keywords": [
+    "animaux",
+    "éducation",
+    "ethnolinguistique",
+    "proverbe",
+    "Sanan"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/k_education",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Education"
+        },
+        {
+          "@language": "fr",
+          "@value": "Éducation"
+        }
+      ],
+      "termCode": "k_education",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      },
+      "sameAs": [
+        "http://vocabularies.unesco.org/thesaurus/concept2",
+        "https://ark.frantiq.fr/ark:/26678/pcrtgkti2gYbdf",
+        "https://data.bnf.fr/ark:/12148/cb13318807v",
+        "https://elsst.cessda.eu/id/7/c5310e73-4a7f-4ef6-b8d4-6fe62cef9281"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/k_ethnolinguistique",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Ethnolinguistics"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ethnolinguistique"
+        }
+      ],
+      "termCode": "k_ethnolinguistique",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      },
+      "sameAs": [
+        "http://vocabularies.unesco.org/thesaurus/concept6988",
+        "https://data.bnf.fr/ark:/12148/cb119353502"
+      ]
+    }
+  ],
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Revue burkinabè de la recherche, Lettres, Sciences sociales et humaines"
+  },
+  "sameAs": "https://doi.org/10.64707/revstlsh.v41i2%20(1).2008"
+}

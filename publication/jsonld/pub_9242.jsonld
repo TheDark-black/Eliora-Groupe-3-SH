@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://progres.gov.bf/ujkz/publications/9242/details",
+  "url": "https://progres.gov.bf/ujkz/publications/9242/details",
+  "name": "The use of mobile phone surveys for rapid mortality monitoring: a national study in Burkina Faso",
+  "abstract": "Background: In low- and middle-income countries, death registration remains low, and mortality estimation is heavily based on surveys and censuses conducted through face-to-face interviews. These operations are costly and time-consuming, and are difficult to conduct during health and security crises. Taking advantage of the rapid increase in cell phone network coverage, mobile phone surveys (MPS) have recently started to be used to collect mortality data. Objective: We computed mortality levels obtained from a national MPS conducted in 2021–2022 in Burkina Faso and compare them to estimates from censuses, surveys, and modeled estimates developed by United Nations agencies. Methods: The MPS included three modules adapted from standard questionnaires to reduce interview length: (1) truncated birth histories, (2) summary sibling histories, and (3) parental survival histories. We applied direct and indirect mortality estimation methods and used post-stratification weights to account for sample selectivity. Results: Indirect estimates of under-5 mortality aligned with UN estimates, but direct estimates extracted from truncated birth histories provided lower mortality rates. However, these lower direct estimates were consistent with the latest Demographic and Health Surveys, conducted in 2021. MPS estimates of 35q15 derived from the sibling histories were about half of those published by the UN. This downward bias is likely due to errors in reporting siblings’ ages and timing of death. Mortality levels at older ages (30q50) from the parental survival histories were also substantially lower than model-based UN estimates (with a relative difference of –20% among men and –34% among women). Contribution: MPS are a promising tool for the rapid measurement of age-specific mortality in settings where face-to-face surveys are difficult to implement. However, our findings also indicate that further research is needed to evaluate and improve on the quality of data collected over the phone.",
+  "inLanguage": "en",
+  "datePublished": "2025",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "ProGRES",
+      "value": "9242"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "doi",
+      "value": "10.4054/demres.2025.52.16"
+    }
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "identifier": "auteur_bloc_d44edc92599c"
+    }
+  ],
+  "keywords": [
+    "age-specific mortality patterns",
+    "data quality",
+    "Demographic Health Surveys",
+    "direct estimation",
+    "health and security crises",
+    "low-and-middle-income countries",
+    "mobile phones",
+    "mortality",
+    "sample selection",
+    "surveys",
+    "under-five mortality"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/k_mortalite",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Mortality"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mortalité"
+        }
+      ],
+      "termCode": "k_mortalite",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      },
+      "sameAs": [
+        "http://vocabularies.unesco.org/thesaurus/concept7468",
+        "https://ark.frantiq.fr/ark:/26678/pcrt15aHZfFFrw",
+        "https://data.bnf.fr/ark:/12148/cb119563187"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "skos:closeMatch",
+          "value": "https://elsst.cessda.eu/id/7/dcd368c4-512d-4804-935f-bee93db0bf73"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://example.org/eliora/g3/vocab/shs/k_mortalite_des_moins_de_cinq_ans",
+      "name": [
+        {
+          "@language": "en",
+          "@value": "Under-five mortality"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mortalité des moins de cinq ans"
+        }
+      ],
+      "termCode": "k_mortalite_des_moins_de_cinq_ans",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "http://example.org/eliora/g3/vocab/shs/schema_shs",
+        "name": "Thésaurus SHS ÉLIORA G3",
+        "url": "https://github.com/TheDark-black/eliora-groupe-3-shs"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "skos:closeMatch",
+          "value": "http://vocabularies.unesco.org/thesaurus/concept5070"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "skos:closeMatch",
+          "value": "https://elsst.cessda.eu/id/7/44c1bd74-291f-4f5c-b2b3-8065ec3c66f8"
+        }
+      ]
+    }
+  ],
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Demographic Research"
+  },
+  "sameAs": "https://doi.org/10.4054/demres.2025.52.16"
+}

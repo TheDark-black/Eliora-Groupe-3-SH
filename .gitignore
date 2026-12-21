@@ -1,0 +1,16 @@
+# Données brutes : contiennent des noms d'auteurs, ne jamais les versionner ni les publier
+data/brut/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Divers
+.DS_Store
+# Outils téléchargés (qSKOS, etc.)
+outils/
+tools/
+
+# Gros fichiers téléchargés
+thesaurus/unesco-thesaurus.ttl

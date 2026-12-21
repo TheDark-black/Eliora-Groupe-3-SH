@@ -1,0 +1,36 @@
+indicateur,valeur
+publications,300.0
+couples_publication_motcle,1386.0
+mots_cles_distincts,1068.0
+mots_cles_par_publication_moyenne,4.62
+mots_cles_apparaissant_une_seule_fois,930.0
+doi_absents,216.0
+types_absents,9.0
+resumes_inutilisables,2.0
+titres_avec_reference_collee,1.0
+ids_auteurs_distincts,250.0
+mots_cles_langue_fr,476.0
+part_mots_cles_langue_fr_pct,34.3
+mots_cles_langue_en,128.0
+part_mots_cles_langue_en_pct,9.2
+mots_cles_langue_neutre,138.0
+part_mots_cles_langue_neutre_pct,10.0
+mots_cles_langue_langue_nationale,1.0
+part_mots_cles_langue_langue_nationale_pct,0.1
+mots_cles_langue_indetermine,643.0
+part_mots_cles_langue_indetermine_pct,46.4
+part_fr_probable_hors_neutres_pct,71.9
+part_en_probable_hors_neutres_pct,28.1
+discipline: Sociologie,50.0
+discipline: Géographie,50.0
+discipline: Histoire & Archéologie,50.0
+discipline: Langues et littératures,50.0
+discipline: Sciences de l'éducation,50.0
+discipline: Démographie,50.0
+annee: 2023,14.0
+annee: 2024,26.0
+annee: 2025,160.0
+annee: 2026,100.0
+type: Article,267.0
+type: Communication,24.0
+type: Non renseigné,9.0

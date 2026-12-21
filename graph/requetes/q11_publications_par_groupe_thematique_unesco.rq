@@ -1,0 +1,17 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+
+# Les mots-clés du corpus sont alignés (exactMatch / closeMatch) sur des concepts UNESCO.
+# La hiérarchie vient du thésaurus : chaque concept est membre (skos:member) d'un groupe thématique.
+SELECT ?groupe (COUNT(DISTINCT ?p) AS ?nb_publications) (COUNT(DISTINCT ?concept) AS ?nb_concepts)
+WHERE {
+  ?c skos:exactMatch|skos:closeMatch ?concept .
+  FILTER(STRSTARTS(STR(?concept), "http://vocabularies.unesco.org/thesaurus/"))
+  ?p dcterms:subject ?c .
+  ?g skos:member ?concept ;
+     skos:prefLabel ?groupe .
+  FILTER(LANG(?groupe) = "fr")
+}
+GROUP BY ?groupe
+ORDER BY DESC(?nb_publications) ?groupe

@@ -1,0 +1,16 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX fabio: <http://purl.org/spar/fabio/>
+PREFIX progres: <http://example.org/eliora/g3/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# APPROXIMATION par libellés. Après alignement : ?c skos:broader* <concept UNESCO « Éducation »>.
+SELECT ?annee (COUNT(DISTINCT ?p) AS ?nb_publications)
+WHERE {
+  ?p dcterms:subject ?c ;
+     dcterms:issued ?annee .
+  ?c skos:prefLabel|skos:altLabel ?mot_cle .
+  FILTER(REGEX(STR(?mot_cle), "éducati|educati|enseignement|scolari|apprentissage|formation|élève|eleve|école|ecole|pédagog|pedagog", "i"))
+}
+GROUP BY ?annee
+ORDER BY ?annee

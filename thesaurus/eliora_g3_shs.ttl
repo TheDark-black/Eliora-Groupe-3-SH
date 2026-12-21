@@ -1,0 +1,111 @@
+@prefix : <http://example.org/eliora/g3/vocab/shs/> .
+@prefix grddl: <http://www.w3.org/2003/g/data-view#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix skosxl: <http://www.w3.org/2008/05/skos-xl#> .
+
+<http://example.org/eliora/g3/vocab/shs/> a owl:Ontology .
+
+:conceptScheme_63e89164 a skos:ConceptScheme;
+  skosxl:prefLabel :xl_fr_a6157ea7, :xl_en_fc273f08 .
+
+:xl_fr_a6157ea7 a skosxl:Label;
+  skosxl:literalForm "Sciences humaines et sociales"@fr .
+
+:xl_en_fc273f08 a skosxl:Label;
+  skosxl:literalForm "Humanities and Social Sciences"@en .
+
+:c_5dd6c14b a skos:Concept;
+  skosxl:prefLabel :xl_fr_f09451e4, :xl_en_5b290f22;
+  skos:inScheme :conceptScheme_63e89164;
+  skos:topConceptOf :conceptScheme_63e89164 .
+
+:xl_fr_f09451e4 a skosxl:Label;
+  skosxl:literalForm "Sociologie"@fr .
+
+:xl_en_5b290f22 a skosxl:Label;
+  skosxl:literalForm "Sociology"@en .
+
+:c_6829928f a skos:Concept;
+  skosxl:prefLabel :xl_fr_c564461f, :xl_en_50956156;
+  skos:inScheme :conceptScheme_63e89164;
+  skos:topConceptOf :conceptScheme_63e89164 .
+
+:xl_fr_c564461f a skosxl:Label;
+  skosxl:literalForm "Géographie"@fr .
+
+:xl_en_50956156 a skosxl:Label;
+  skosxl:literalForm "Geography"@en .
+
+:c_f2c8474d a skos:Concept;
+  skosxl:prefLabel :xl_fr_ce8ded19, :xl_en_fabe5a96;
+  skos:inScheme :conceptScheme_63e89164;
+  skos:topConceptOf :conceptScheme_63e89164 .
+
+:xl_fr_ce8ded19 a skosxl:Label;
+  skosxl:literalForm "Langues et littératures"@fr .
+
+:c_33b29cef a skos:Concept;
+  skosxl:prefLabel :xl_fr_f2420635, :xl_en_2310174d;
+  skos:inScheme :conceptScheme_63e89164;
+  skos:topConceptOf :conceptScheme_63e89164 .
+
+:xl_fr_f2420635 a skosxl:Label;
+  skosxl:literalForm "Histoire"@fr .
+
+:xl_en_2310174d a skosxl:Label;
+  skosxl:literalForm "History"@en .
+
+:xl_en_fabe5a96 a skosxl:Label;
+  skosxl:literalForm "Languages and literatures"@en .
+
+:c_eb62f44d a skos:Concept;
+  skosxl:prefLabel :xl_fr_f96d6567, :xl_en_02f280f3;
+  skos:inScheme :conceptScheme_63e89164;
+  skos:topConceptOf :conceptScheme_63e89164 .
+
+:xl_fr_f96d6567 a skosxl:Label;
+  skosxl:literalForm "Sciences de l'éducation"@fr .
+
+:xl_en_02f280f3 a skosxl:Label;
+  skosxl:literalForm "Education sciences"@en .
+
+:c_4c43dea2 a skos:Concept;
+  skosxl:prefLabel :xl_fr_9b5467c4, :xl_en_a80f2eda;
+  skos:inScheme :conceptScheme_63e89164;
+  skos:topConceptOf :conceptScheme_63e89164 .
+
+:xl_fr_9b5467c4 a skosxl:Label;
+  skosxl:literalForm "Démographie"@fr .
+
+:xl_en_a80f2eda a skosxl:Label;
+  skosxl:literalForm "Demography"@en .
+
+:c_eb969d01 a skos:Concept;
+  skos:definition "Situation d'insécurité prolongée liée aux violences armées et au terrorisme dans le contexte burkinabè, qui affecte les populations, leurs déplacements et leur accès aux services."@fr;
+  skosxl:prefLabel :xl_fr_a8ea814d, :xl_en_b7458cc2;
+  skos:inScheme :conceptScheme_63e89164;
+  skos:broader :c_5dd6c14b .
+
+:xl_fr_a8ea814d a skosxl:Label;
+  skosxl:literalForm "Crise sécuritaire"@fr .
+
+:xl_en_b7458cc2 a skosxl:Label;
+  skosxl:literalForm "Security crisis"@en .
+
+:c_024a76b4 a skos:Concept;
+  skos:definition "Système de production qui associe l'agriculture et l'élevage au sein d'un même territoire ou d'un même ménage."@fr;
+  skosxl:prefLabel :xl_fr_025fb76c, :xl_en_759a9964;
+  skos:inScheme :conceptScheme_63e89164;
+  skos:broader :c_6829928f .
+
+:xl_fr_025fb76c a skosxl:Label;
+  skosxl:literalForm "Agropastoralisme"@fr .
+
+:xl_en_759a9964 a skosxl:Label;
+  skosxl:literalForm "Agropastoralism"@en .
